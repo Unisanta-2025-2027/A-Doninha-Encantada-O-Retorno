@@ -1,0 +1,14 @@
+D:\Dev 2026\ModelsDoninhaEncantada2\ModelsDoninhaEncantada2\bin\Debug\net10.0\ModelsDoninhaEncantada2.exe
+D:\Dev 2026\ModelsDoninhaEncantada2\ModelsDoninhaEncantada2\bin\Debug\net10.0\ModelsDoninhaEncantada2.deps.json
+D:\Dev 2026\ModelsDoninhaEncantada2\ModelsDoninhaEncantada2\bin\Debug\net10.0\ModelsDoninhaEncantada2.runtimeconfig.json
+D:\Dev 2026\ModelsDoninhaEncantada2\ModelsDoninhaEncantada2\bin\Debug\net10.0\ModelsDoninhaEncantada2.dll
+D:\Dev 2026\ModelsDoninhaEncantada2\ModelsDoninhaEncantada2\bin\Debug\net10.0\ModelsDoninhaEncantada2.pdb
+D:\Dev 2026\ModelsDoninhaEncantada2\ModelsDoninhaEncantada2\obj\Debug\net10.0\ModelsDoninhaEncantada2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dev 2026\ModelsDoninhaEncantada2\ModelsDoninhaEncantada2\obj\Debug\net10.0\ModelsDoninhaEncantada2.AssemblyInfoInputs.cache
+D:\Dev 2026\ModelsDoninhaEncantada2\ModelsDoninhaEncantada2\obj\Debug\net10.0\ModelsDoninhaEncantada2.AssemblyInfo.cs
+D:\Dev 2026\ModelsDoninhaEncantada2\ModelsDoninhaEncantada2\obj\Debug\net10.0\ModelsDoninhaEncantada2.csproj.CoreCompileInputs.cache
+D:\Dev 2026\ModelsDoninhaEncantada2\ModelsDoninhaEncantada2\obj\Debug\net10.0\ModelsDoninhaEncantada2.dll
+D:\Dev 2026\ModelsDoninhaEncantada2\ModelsDoninhaEncantada2\obj\Debug\net10.0\refint\ModelsDoninhaEncantada2.dll
+D:\Dev 2026\ModelsDoninhaEncantada2\ModelsDoninhaEncantada2\obj\Debug\net10.0\ModelsDoninhaEncantada2.pdb
+D:\Dev 2026\ModelsDoninhaEncantada2\ModelsDoninhaEncantada2\obj\Debug\net10.0\ModelsDoninhaEncantada2.genruntimeconfig.cache
+D:\Dev 2026\ModelsDoninhaEncantada2\ModelsDoninhaEncantada2\obj\Debug\net10.0\ref\ModelsDoninhaEncantada2.dll
