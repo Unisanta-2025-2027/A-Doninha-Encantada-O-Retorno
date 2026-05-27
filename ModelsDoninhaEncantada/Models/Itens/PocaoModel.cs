@@ -1,4 +1,3 @@
-using ItemModels;
 using Enums;
 
 public class PocaoModel : ItemModel
