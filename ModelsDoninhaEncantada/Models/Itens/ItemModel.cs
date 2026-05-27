@@ -1,7 +1,6 @@
 using Enums;
 
-namespace ItemModels
-{
+
     public abstract class ItemModel
     {
         private static int _contadorId = 0;
@@ -66,4 +65,3 @@ namespace ItemModels
             Quantidade -= quantidade;
         }
     }
-}
