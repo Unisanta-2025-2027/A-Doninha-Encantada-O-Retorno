@@ -1,6 +1,5 @@
 using Enums;
 
-
     public abstract class ItemModel
     {
         private static int _contadorId = 0;
