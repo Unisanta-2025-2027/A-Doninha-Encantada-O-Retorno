@@ -24,4 +24,14 @@ namespace Enums
     {
         Humano, Elfo, Anao, Orc, Halfling, Yordle, Draconato, Vastaya
     }
+
+    public enum RankMissao
+    {
+        S, A, B, C, D
+    }
+
+    public enum StatusMissao
+    {
+        Disponivel, EmAndamento, Concluida, Cancelada
+    }
 }
