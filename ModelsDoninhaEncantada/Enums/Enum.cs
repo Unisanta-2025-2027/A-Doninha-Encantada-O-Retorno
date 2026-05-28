@@ -14,4 +14,14 @@ namespace Enums
     {
         Vida, Mana
     }
+
+    public enum ClasseAventureiro
+    {
+        Mago, Ladino, Bardo, Guerreiro, Patrulheiro, Barbaro, Paladino, Monge, Druida
+    }
+
+    public enum RacaAventureiro
+    {
+        Humano, Elfo, Anao, Orc, Halfling, Yordle, Draconato, Vastaya
+    }
 }
